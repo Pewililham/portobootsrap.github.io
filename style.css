@@ -1,0 +1,82 @@
+/* === Custom Variables & Base === */
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --light: #f8fafc;
+  --dark: #0f172a;
+  --gray: #64748b;
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+}
+
+/* === Navbar Brand === */
+.navbar-brand {
+  font-weight: 700;
+  color: var(--primary) !important;
+}
+
+/* === Buttons (Custom Hover Effects) === */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* === Card Hover Effect (Optional Enhancement) === */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 4px solid var(--primary);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* === Dashboard Preview Overlay (Custom) === */
+.dashboard-preview {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.dashboard-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  padding: 1.5rem;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.dashboard-preview:hover .dashboard-overlay {
+  opacity: 1;
+}
+.dashboard-overlay h3, .dashboard-overlay p {
+  margin: 0;
+  text-align: center;
+}
+.dashboard-overlay h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* === Footer === */
+footer.bg-light {
+  border-top: 1px solid #e2e8f0;
+}
+
+/* === Smooth Scroll === */
+html {
+  scroll-behavior: smooth;
+}
